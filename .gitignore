@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+sessions/
+configs/local.json
+*.log
+.DS_Store

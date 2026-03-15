@@ -1,0 +1,20 @@
+{
+    "github": {
+        "token": "asdasdasdasdasd",
+        "data_repo": "Saddypi412/sadface-c2-data",
+        "owner": "Saddypi412"
+    },
+    "discord": {
+        "webhook": "https://discord.com/api/webhooks/1482655470916206624/Zr-HVho4DLZJtoUw-GtU3oasGkKHDN8D8oB_mzWzDtouTKpxqvVGqGeG9v05NYy-jDNd"
+    },
+    "telegram": {
+        "enabled": false,
+        "bot_token": "",
+        "chat_id": ""
+    },
+    "defaults": {
+        "jitter_min": 180,
+        "jitter_max": 420,
+        "kill_date": "2026-06-01"
+    }
+}
